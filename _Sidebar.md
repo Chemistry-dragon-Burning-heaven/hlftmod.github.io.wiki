@@ -3,3 +3,4 @@
 * ### [浇铸合成](https://github.com/Chemistry-dragon-Burning-heaven/hlftmod.github.io/wiki/%E6%B5%87%E9%93%B8%E5%90%88%E6%88%90)  
 * ### [压模合成](https://github.com/Chemistry-dragon-Burning-heaven/hlftmod.github.io/wiki/%E5%8E%8B%E6%A8%A1%E5%90%88%E6%88%90)  
 * ### [物品熔炼](https://github.com/Chemistry-dragon-Burning-heaven/hlftmod.github.io/wiki/%E7%89%A9%E5%93%81%E7%86%94%E7%82%BC)
+### **小技巧** 
