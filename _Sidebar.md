@@ -5,6 +5,7 @@
 * ### [压模合成](https://github.com/Chemistry-dragon-Burning-heaven/hlftmod.github.io/wiki/%E5%8E%8B%E6%A8%A1%E5%90%88%E6%88%90)  
 * ### [物品熔炼](https://github.com/Chemistry-dragon-Burning-heaven/hlftmod.github.io/wiki/%E7%89%A9%E5%93%81%E7%86%94%E7%82%BC)  
 * ### [匠魂合金](https://github.com/Chemistry-dragon-Burning-heaven/hlftmod.github.io/wiki/%E5%8C%A0%E9%AD%82%E5%90%88%E9%87%91)  
+* ### [添加新材料](https://github.com/Chemistry-dragon-Burning-heaven/hlftmod.github.io/wiki/%E6%B7%BB%E5%8A%A0%E6%96%B0%E6%9D%90%E6%96%99)  
 ### **小技巧** 
 * ### [获取注册名](https://github.com/Chemistry-dragon-Burning-heaven/hlftmod.github.io/wiki/%E8%8E%B7%E5%8F%96%E6%B3%A8%E5%86%8C%E5%90%8D)  
 
